@@ -1,5 +1,9 @@
 # DocuMind AI — RAG Document Assistant
 
+<https://documind-rag-demo-8wvrba8q3zhs3ipqhxetu5.streamlit.app/>
+
+**Live Demo:** [Launch DocuMind AI](https://documind-rag-demo-8wvrba8q3zhs3ipqhxetu5.streamlit.app/)
+
 A public-facing Retrieval-Augmented Generation demo built with Streamlit and Google's Gemini API. Upload PDF, DOCX, TXT or Markdown files, create a semantic index, ask questions, and inspect retrieved source chunks behind each answer.
 
 ## Features
