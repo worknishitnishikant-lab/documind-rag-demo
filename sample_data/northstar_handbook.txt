@@ -1,0 +1,37 @@
+NORTHSTAR ANALYTICS — EMPLOYEE HANDBOOK (FICTIONAL DEMO DATA)
+
+ABOUT THE COMPANY
+Northstar Analytics is a fictional data and technology company. Its mission is to help teams make better decisions through responsible analytics and software. This handbook is a sample document created solely to demonstrate document question answering.
+
+WORKING HOURS AND FLEXIBILITY
+The standard collaboration window is 10:00 AM to 4:00 PM local team time, Monday through Friday. Employees may arrange their remaining hours flexibly with their manager. Teams should document working agreements and keep calendars up to date. Remote work is supported for roles that can be performed securely off-site. Employees working remotely must use approved devices and protect company information.
+
+ANNUAL LEAVE
+Full-time employees receive 20 days of paid annual leave per calendar year, accrued monthly. Leave requests of one or two days should normally be submitted at least five working days in advance. Requests for a week or longer should be submitted at least three weeks in advance. Managers approve leave based on team coverage. Unused annual leave may be carried forward up to five days, which must be used by March 31 of the following year. Public holidays are separate from annual leave.
+
+SICK LEAVE
+Employees receive 10 paid sick days per calendar year. If an employee is unwell, they should notify their manager as early as practical. A medical certificate may be requested for absences longer than three consecutive working days. Sick leave is not a substitute for annual leave and cannot be exchanged for cash.
+
+PARENTAL LEAVE
+Eligible primary caregivers may take 16 weeks of paid parental leave. Eligible secondary caregivers may take four weeks of paid parental leave. Employees should contact People Operations at least 30 days before planned leave where possible. Applicable local laws take precedence over this sample policy.
+
+EXPENSE REIMBURSEMENT
+Pre-approved business travel, lodging, and meals may be reimbursed when supported by itemized receipts. Expense claims should be submitted through the expense portal within 30 days of the transaction. Manager approval is required for individual expenses above INR 10,000. Alcohol, personal entertainment, traffic fines, and unapproved upgrades are not reimbursable. Reimbursement is normally processed in the next monthly payment cycle after approval.
+
+LEARNING AND DEVELOPMENT
+Each full-time employee has an annual learning allowance of INR 30,000. The allowance may be used for role-related courses, books, conferences, and approved certification exams. Employees should obtain manager approval before making a purchase. Unused allowance expires at the end of the calendar year and is not paid out as cash.
+
+PERFORMANCE AND FEEDBACK
+Employees and managers should hold a one-to-one meeting at least once every month. Formal performance reviews take place twice per year, in June and December. Reviews consider outcomes, collaboration, quality, customer impact, and development goals. Employees are encouraged to maintain a short record of accomplishments and feedback throughout the year.
+
+INFORMATION SECURITY
+Employees must use multi-factor authentication on company accounts. Company data must be stored only in approved systems. Sensitive information must not be copied to personal email, personal cloud drives, or unapproved AI tools. Suspected security incidents should be reported immediately to security@example.invalid. Access is granted according to least-privilege principles and should be removed when no longer required.
+
+EQUIPMENT AND IT SUPPORT
+Employees receive a company-managed laptop and required accessories based on role. Equipment must be protected from loss and unauthorized access. IT support requests should be submitted through the internal help desk. Lost or stolen equipment must be reported immediately. Employees must return company equipment when their employment ends.
+
+FIRST 90 DAYS
+New employees complete onboarding during their first week, meet their manager to agree on goals, complete required security training, and review team documentation. A 30-day check-in covers onboarding progress. A 60-day check-in reviews early contributions and support needs. A 90-day check-in reviews goals, feedback, and the next development plan.
+
+DISCLAIMER
+Northstar Analytics and all policies in this file are fictional and intended only for a software demonstration. They are not legal, HR, or employment advice.
