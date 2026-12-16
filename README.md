@@ -8,7 +8,7 @@ A public-facing Retrieval-Augmented Generation demo built with Streamlit and Goo
 - Paragraph-aware chunking with overlap
 - Gemini embeddings (`gemini-embedding-001`)
 - In-memory vector index with normalized cosine similarity
-- Top-k semantic retrieval and grounded Gemini answers
+- Top-k semantic retrieval and grounded Gemini 3.5 Flash-Lite answers
 - Source citations and multi-turn chat
 - Bundled fictional employee handbook for instant testing
 - API key stored in Streamlit secrets/environment, never in source code
