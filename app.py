@@ -10,7 +10,7 @@ from pypdf import PdfReader
 
 APP_TITLE="DocuMind AI"
 EMBEDDING_MODEL=os.getenv("GEMINI_EMBEDDING_MODEL","gemini-embedding-001")
-GENERATION_MODEL=os.getenv("GEMINI_MODEL","gemini-2.5-flash")
+GENERATION_MODEL=os.getenv("GEMINI_MODEL","gemini-3.5-flash-lite")
 MAX_FILES,MAX_FILE_MB,MAX_CHUNKS,MAX_QUESTIONS=5,12,300,20
 CHUNK_SIZE,OVERLAP,TOP_K=1100,180,5
 st.set_page_config(page_title=APP_TITLE,page_icon="🧠",layout="wide")
